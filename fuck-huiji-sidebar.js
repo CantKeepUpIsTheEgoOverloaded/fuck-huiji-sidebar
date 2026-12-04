@@ -7,6 +7,9 @@
 // @match        https://*.huijiwiki.com/*
 // @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 // @grant        none
+// @license      MIT
+// @downloadURL  https://update.greasyfork.org/scripts/608558/Fuck%20Huiji%20Sidebar.user.js
+// @updateURL    https://update.greasyfork.org/scripts/608558/Fuck%20Huiji%20Sidebar.meta.js
 // ==/UserScript==
 
 (function() {
