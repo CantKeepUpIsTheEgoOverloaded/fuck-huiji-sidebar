@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Fuck Huiji Sidebar
 // @namespace    http://tampermonkey.net/
-// @version      2026-12-01
+// @version      2026-12-04
 // @description  remove sidebar from *.huijiwiki.com
 // @author       CantKeepUpIsTheEgoOverloaded
 // @match        https://*.huijiwiki.com/*
