@@ -47,6 +47,13 @@
     });
     waitForElm('#wrapper').then((element) => {
         element.style.setProperty('padding-left', 0);
+
+        var dummySidebar = document.createElement("div");
+        dummySidebar.classList.add("drawer-left-container")
+        dummySidebar.style.position = "fixed";
+        dummySidebar.style.width = "250px";
+        dummySidebar.style.height = "100%";
+        element.appendChild(dummySidebar);
     });
     waitForElm('.skin-subnav').then((element) => {
         element.style.setProperty('left', 0);
