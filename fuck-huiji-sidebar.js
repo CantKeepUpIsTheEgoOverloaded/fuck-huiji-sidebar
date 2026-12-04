@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Fuck Huiji Sidebar
 // @namespace    http://tampermonkey.net/
-// @version      2026-12-04
+// @version      2026-12-04-2
 // @description  remove sidebar from *.huijiwiki.com
 // @author       CantKeepUpIsTheEgoOverloaded
 // @match        https://*.huijiwiki.com/*
@@ -51,6 +51,7 @@
         var dummySidebar = document.createElement("div");
         dummySidebar.classList.add("drawer-left-container")
         dummySidebar.style.position = "fixed";
+        dummySidebar.style.zIndex = "-1";
         dummySidebar.style.width = "250px";
         dummySidebar.style.height = "100%";
         element.appendChild(dummySidebar);
