@@ -9,19 +9,19 @@
 // @supportURL         https://github.com/CantKeepUpIsTheEgoOverloaded/fuck-huiji-sidebar/issues
 // ==/UserScript==
 
-(function() {
-    'use strict';
+(function () {
+    "use strict";
 
     // Source - https://stackoverflow.com/a/61511955
     // Posted by Yong Wang, modified by community. See post 'Timeline' for change history
     // Retrieved 2026-12-01, License - CC BY-SA 4.0
-    function waitForElm(selector) {
-        return new Promise(resolve => {
+    function waitForElement(selector) {
+        return new Promise((resolve) => {
             if (document.querySelector(selector)) {
                 return resolve(document.querySelector(selector));
             }
 
-            const observer = new MutationObserver(mutations => {
+            const observer = new MutationObserver((mutations) => {
                 if (document.querySelector(selector)) {
                     observer.disconnect();
                     resolve(document.querySelector(selector));
@@ -31,29 +31,29 @@
             // If you get "parameter 1 is not of type 'Node'" error, see https://stackoverflow.com/a/77855838/492336
             observer.observe(document.body, {
                 childList: true,
-                subtree: true
+                subtree: true,
             });
         });
     }
 
-    waitForElm('.n-drawer-container').then((element) => {
+    waitForElement(".n-drawer-container").then((element) => {
         element.remove();
     });
-    waitForElm('.skin-panel-switch').then((element) => {
+    waitForElement(".skin-panel-switch").then((element) => {
         element.remove();
     });
-    waitForElm('#wrapper').then((element) => {
-        element.style.setProperty('padding-left', 0);
+    waitForElement("#wrapper").then((element) => {
+        element.style.setProperty("padding-left", 0);
 
         var dummySidebar = document.createElement("div");
-        dummySidebar.classList.add("drawer-left-container")
+        dummySidebar.classList.add("drawer-left-container");
         dummySidebar.style.position = "fixed";
         dummySidebar.style.zIndex = "-1";
         dummySidebar.style.width = "250px";
         dummySidebar.style.height = "100%";
         element.appendChild(dummySidebar);
     });
-    waitForElm('.skin-subnav').then((element) => {
-        element.style.setProperty('left', 0);
+    waitForElement(".skin-subnav").then((element) => {
+        element.style.setProperty("left", 0);
     });
 })();
