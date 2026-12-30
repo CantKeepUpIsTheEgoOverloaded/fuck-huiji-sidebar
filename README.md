@@ -1,2 +1,4 @@
 # Fuck Huiji Sidebar
-This is a Tampermonkey script to remove sidebar from `*.huijiwiki.com`.
+Remove sidebar from *.huijiwiki.com.
+
+[Greasy Fork](https://greasyfork.org/zh-CN/scripts/608558-huiji-sidebar)
