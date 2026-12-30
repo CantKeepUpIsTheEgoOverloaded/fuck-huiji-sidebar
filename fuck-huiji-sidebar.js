@@ -1,15 +1,12 @@
 // ==UserScript==
-// @name         Fuck Huiji Sidebar
-// @namespace    http://tampermonkey.net/
-// @version      2026-12-04-2
-// @description  remove sidebar from *.huijiwiki.com
-// @author       CantKeepUpIsTheEgoOverloaded
-// @match        https://*.huijiwiki.com/*
-// @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-// @grant        none
-// @license      MIT
-// @downloadURL  https://update.greasyfork.org/scripts/608558/Fuck%20Huiji%20Sidebar.user.js
-// @updateURL    https://update.greasyfork.org/scripts/608558/Fuck%20Huiji%20Sidebar.meta.js
+// @name               Fuck Huiji Sidebar
+// @description        Remove sidebar from *.huijiwiki.com.
+// @description:zh-CN  移除 *.huijiwiki.com 的侧边栏。
+// @namespace          CantKeepUpIsTheEgoOverLoaded
+// @version            1.0.0
+// @match              https://*.huijiwiki.com/*
+// @license            MIT
+// @supportURL         https://github.com/CantKeepUpIsTheEgoOverloaded/fuck-huiji-sidebar/issues
 // ==/UserScript==
 
 (function() {
